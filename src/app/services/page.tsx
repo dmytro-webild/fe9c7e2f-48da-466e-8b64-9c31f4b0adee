@@ -94,7 +94,7 @@ export default function LandingPage() {
           ],
         },
       ]}
-      title="Our Services"
+      title="Simple, Transparent Pricing "
       description="Professional local SEO pricing packages for home service businesses."
     />
   </div>
