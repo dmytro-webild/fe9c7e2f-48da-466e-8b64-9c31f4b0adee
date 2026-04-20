@@ -47,8 +47,8 @@ export default function LandingPage() {
       title="Book Your Free GBP Audit"
       description="Fill out the form below or contact us directly. We respond within 24 hours."
       buttons={[
-        {
-          text: "Book My Free Audit",          href: "https://calendly.com/tyler-localrankexperts/30min"},
+        { text: "Book My Free Audit", href: "https://calendly.com/tyler-localrankexperts/30min" },
+        { text: "Call (403) 850-8568", href: "tel:+14038508568" }
       ]}
     />
   </div>
@@ -81,6 +81,7 @@ export default function LandingPage() {
           title: "Contact",          items: [
             {
               label: "tyler@localrankexperts.ca",              href: "mailto:tyler@localrankexperts.ca"},
+            { label: "(403) 850-8568", href: "tel:+14038508568" },
             {
               label: "localrankexperts.ca",              href: "https://localrankexperts.ca"},
           ],
