@@ -6,10 +6,8 @@ import ContactCTA from '@/components/sections/contact/ContactCTA';
 import FeatureCardTwentyFour from '@/components/sections/feature/FeatureCardTwentyFour';
 import FooterMedia from '@/components/sections/footer/FooterMedia';
 import HeroBillboard from '@/components/sections/hero/HeroBillboard';
-import MetricCardOne from '@/components/sections/metrics/MetricCardOne';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import TextAbout from '@/components/sections/about/TextAbout';
-import { LineChart, MapPin, Target } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -89,22 +87,6 @@ export default function LandingPage() {
       ]}
       title="What We Do"
       description="Specialized local search services designed to get you found by local customers."
-    />
-  </div>
-
-  <div id="why-us" data-section="why-us">
-      <MetricCardOne
-      animationType="slide-up"
-      textboxLayout="default"
-      gridVariant="uniform-all-items-equal"
-      useInvertedBackground={false}
-      metrics={[
-        { id: "m1", value: "100%", title: "Calgary-focused", description: "We only work with businesses in the YYC region.", icon: MapPin },
-        { id: "m2", value: "Local SEO", title: "Specialists", description: "No generalist marketing - just local maps.", icon: Target },
-        { id: "m3", value: "Live", title: "Transparency", description: "You see exactly where you rank daily.", icon: LineChart },
-      ]}
-      title="Why Local Rank Experts"
-      description="We are Calgary's local SEO specialists."
     />
   </div>
 
