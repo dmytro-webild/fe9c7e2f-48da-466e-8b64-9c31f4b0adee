@@ -43,7 +43,7 @@ export default function LandingPage() {
       title="Calgary's Local SEO Specialists."
       description="More calls. More customers. All from Google Maps. "
       buttons={[
-        { text: "Book Your Free GBP Audit", href: "/contact" },
+        { text: "Book Your Free GBP Audit", href: "https://calendly.com/tyler-localrankexperts/30min" },
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CVsKYOORG1QTC0iM3LA3BfvJY3/uploaded-1776697582356-a1c5dns3.png"
       imageAlt="Professional, minimalist illustration representing local search and map optimization"
@@ -98,7 +98,7 @@ export default function LandingPage() {
       title="Not sure where you stand on Google Maps?"
       description="Find out for free with a comprehensive GBP audit."
       buttons={[
-        { text: "Book Your Free GBP Audit", href: "/contact" },
+        { text: "Book Your Free GBP Audit", href: "https://calendly.com/tyler-localrankexperts/30min" },
       ]}
     />
   </div>
