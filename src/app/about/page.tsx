@@ -50,7 +50,7 @@ export default function AboutPage() {
               {
                 id: "g1",                groupTitle: "Founder",                members: [
                   {
-                    id: "m1",                    title: "Tyler Wong",                    subtitle: "Founder",                    detail: "Former pro athlete turned SEO specialist, hyper-focused on Calgary local search growth.",                    imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CVsKYOORG1QTC0iM3LA3BfvJY3/icon-of-a-business-profile-dashboard-con-1776696811248-88e16e87.png",                    imageAlt: "Icon of a business profile dashboard construction tool. Clean professional vector icon, minimalist, "
+                    id: "m1",                    title: "Tyler Wong",                    subtitle: "Founder",                    detail: "9 years as a pro hockey player taught me that preparation and execution win. I built Local Rank Experts on that same standard — every client gets a fully optimized profile, transparent reporting, and someone who actually cares about the result.",                    imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CVsKYOORG1QTC0iM3LA3BfvJY3/uploaded-1776707206107-w3hmpydo.jpg",                    imageAlt: "Icon of a business profile dashboard construction tool. Clean professional vector icon, minimalist, "
                   },
                 ],
               },
