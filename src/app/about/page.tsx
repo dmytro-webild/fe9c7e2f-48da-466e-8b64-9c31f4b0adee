@@ -50,7 +50,7 @@ export default function AboutPage() {
               {
                 id: "g1",                groupTitle: "Founder",                members: [
                   {
-                    id: "m1",                    title: "Tyler",                    subtitle: "Founder",                    detail: "Former pro athlete turned SEO specialist, hyper-focused on Calgary local search growth.",                    imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CVsKYOORG1QTC0iM3LA3BfvJY3/icon-of-a-business-profile-dashboard-con-1776696811248-88e16e87.png",                    imageAlt: "Icon of a business profile dashboard construction tool. Clean professional vector icon, minimalist, "
+                    id: "m1",                    title: "Tyler Wong",                    subtitle: "Founder",                    detail: "Former pro athlete turned SEO specialist, hyper-focused on Calgary local search growth.",                    imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CVsKYOORG1QTC0iM3LA3BfvJY3/icon-of-a-business-profile-dashboard-con-1776696811248-88e16e87.png",                    imageAlt: "Icon of a business profile dashboard construction tool. Clean professional vector icon, minimalist, "
                   },
                 ],
               },
