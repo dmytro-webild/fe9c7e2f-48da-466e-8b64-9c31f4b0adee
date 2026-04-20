@@ -77,7 +77,7 @@ export default function LandingPage() {
           subtitle: "GBP Setup",
           features: [
             "New profile setup",
-            "Google verification guidance",
+            "Verification Support",
             "Category alignment",
           ],
         },
@@ -89,7 +89,7 @@ export default function LandingPage() {
           features: [
             "Weekly posts",
             "Review management",
-            "Monthly reports",
+            "Monthly Geo-Grid Reports",
             "Rank tracking",
           ],
         },
