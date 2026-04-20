@@ -55,7 +55,7 @@ export default function AboutPage() {
                 ],
               },
             ]}
-            title="Who We Are "
+            title="About Us "
             description="We are a small, focused agency where you get direct access to the experts doing the work."
           />
         </div>
