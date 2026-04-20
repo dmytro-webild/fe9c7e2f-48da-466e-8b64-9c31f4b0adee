@@ -47,7 +47,7 @@ export default function LandingPage() {
       background={{
         variant: "gradient-bars"}}
       title="Calgary's Local SEO Specialists."
-      description="We get Calgary home service businesses to the top of Google Maps. That's all we do."
+      description="More calls. More customers. All from Google Maps. "
       buttons={[
         {
           text: "Book Your Free GBP Audit",          href: "/contact"},
