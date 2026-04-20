@@ -21,7 +21,7 @@ export default function LandingPage() {
         sizing="largeSizeMediumTitles"
         background="aurora"
         cardStyle="subtle-shadow"
-        primaryButtonStyle="double-inset"
+        primaryButtonStyle="diagonal-gradient"
         secondaryButtonStyle="solid"
         headingFontWeight="normal"
     >

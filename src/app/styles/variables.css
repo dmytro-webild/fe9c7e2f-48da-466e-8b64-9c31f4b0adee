@@ -13,11 +13,11 @@
   --background: #ffffff;
   --card: #f9f9f9;
   --foreground: #000612;
-  --primary-cta: #008080;
+  --primary-cta: #15479c;
   --primary-cta-text: #ffffff;
-  --secondary-cta: #005f73;
+  --secondary-cta: #f9f9f9;
   --secondary-cta-text: #000612;
-  --accent: #008080;
+  --accent: #15479c;
   --background-accent: #e0f2f2;
 
   /* text sizing - set by ThemeProvider */
