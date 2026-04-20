@@ -67,7 +67,7 @@ export default function LandingPage() {
         {
           src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CVsKYOORG1QTC0iM3LA3BfvJY3/professional-headshot-of-happy-local-bus-1776696878966-489c7492.png",          alt: "Client review"},
       ]}
-      avatarText="Trusted by 50+ local Calgary businesses"
+      avatarText=""
       marqueeItems={[
         {
           type: "text",          text: "Calgary SEO"},
