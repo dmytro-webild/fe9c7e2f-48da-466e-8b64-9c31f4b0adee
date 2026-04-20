@@ -76,6 +76,7 @@ export default function AboutPage() {
               {
                 title: "Contact",                items: [
                   { label: "tyler@localrankexperts.ca", href: "mailto:tyler@localrankexperts.ca" },
+                  { label: "(403) 850-8568", href: "tel:+14038508568" },
                   { label: "localrankexperts.ca", href: "https://localrankexperts.ca" },
                 ],
               },
