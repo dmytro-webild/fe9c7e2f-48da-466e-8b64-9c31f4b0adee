@@ -41,6 +41,7 @@ export default function LandingPage() {
           <HeroBillboardDashboard
             title="Calgary's Local SEO Specialists."
             description="More calls. More customers. All from Google Maps."
+            background={{ variant: "radial-gradient" }}
             buttons={[{ text: "Book Your Free GBP Audit", href: "https://calendly.com/tyler-localrankexperts/30min" }]}
             dashboard={{
               title: "Performance Metrics",              logoIcon: Target,
